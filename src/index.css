@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+.font-math {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.ambient-halo {
+  box-shadow:
+    0 0 22px rgba(6, 182, 212, 0.28),
+    0 0 36px rgba(236, 72, 153, 0.22);
+}
+
+.ambient-gradient-bg {
+  background: radial-gradient(circle at 15% 15%, rgba(6, 182, 212, 0.12), transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(236, 72, 153, 0.12), transparent 45%);
+}
